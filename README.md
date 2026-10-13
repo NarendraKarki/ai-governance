@@ -42,7 +42,7 @@ the working.
 | 4 | **AI risk registers and model inventories** | **Live** - two records instead of one spreadsheet, tested on a synthetic retail group with six AI systems ([below](#4-ai-risk-registers-and-model-inventories)) |
 | 5 | **Impact assessments** | **Live**: the DPIA the law already asks for, and the FRIA only some firms owe, told apart on a fictional insurer's underwriting model ([below](#5-impact-assessments)) |
 | 6 | **Vendor assessment** | **Live**: what normal due diligence misses inside an AI tool you buy, layer by layer, and the contract clause each gap needs, on a fictional law firm's contract-review tool ([below](#6-vendor-assessment)) |
-| 7 | Incident response | Coming |
+| 7 | **Incident response** | **Live**: AI incidents with no attacker and no breach, which reporting clocks start (or none), an hour-by-hour log with a live clock tracker, on a fictional energy supplier's customer-service agent ([below](#7-incident-response)) |
 | 8 | Human oversight in practice | Coming |
 
 **Educational, not legal advice.** Every artifact is a template for learning
@@ -639,6 +639,36 @@ against the UK GDPR as amended by the Data (Use and Access) Act 2025
 (transfers now sit in Article 44A) and the consolidated Artificial
 Intelligence Act of 27 July 2026; the folder README sets out what was read,
 when, and what is not covered.
+
+## 7. Incident response
+
+Many AI incidents have no attacker and no breach: the AI follows instructions
+hidden in content, or a model update quietly changes what it does. The usual
+triggers do not fire, and the usual steps fail: the same input can give a
+different answer, the model belongs to the provider, and the evidence may
+already be deleted. One incident can start several reporting clocks at once,
+or none, and the firm still has to act.
+
+**[incident-response/](incident-response/)**: one Excel workbook with ten
+incident types marked standard or AI-specific, a severity scale, a "which
+clocks start?" sheet (plain reasons, the UK and EU basis, and a column for
+your own jurisdiction's law), an hour-by-hour log with a live clock tracker,
+a post-incident review, and blank templates.
+
+The worked example is a fictional GB electricity supplier and its EU
+subsidiary running one customer-service AI agent. Hidden instructions in an
+email make the agent disclose another customer's details and approve refunds:
+a breach report to the Information Commission within 72 hours, a
+precautionary NIS2 early warning from the EU subsidiary within 24 hours, not a
+UK NIS incident because electricity supply was not affected, and no EU AI Act
+clock because the agent is not high-risk. A second incident, an unannounced
+model update that changes answers on payment hardship, starts no reporting
+clock under the laws checked, and the firm acts anyway.
+
+Checked against the UK GDPR as revised to 30 September 2026, the UK NIS
+Regulations 2018, NIS2 and the consolidated Artificial Intelligence Act of
+27 July 2026; the folder README sets out what was read, when, and what is not
+covered.
 
 ## Formats
 
