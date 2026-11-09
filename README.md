@@ -43,7 +43,7 @@ the working.
 | 5 | **Impact assessments** | **Live**: the DPIA the law already asks for, and the FRIA only some firms owe, told apart on a fictional insurer's underwriting model ([below](#5-impact-assessments)) |
 | 6 | **Vendor assessment** | **Live**: what normal due diligence misses inside an AI tool you buy, layer by layer, and the contract clause each gap needs, on a fictional law firm's contract-review tool ([below](#6-vendor-assessment)) |
 | 7 | **Incident response** | **Live**: AI incidents with no attacker and no breach, which reporting clocks start (or none), an hour-by-hour log with a live clock tracker, on a fictional energy supplier's customer-service agent ([below](#7-incident-response)) |
-| 8 | Human oversight in practice | Coming |
+| 8 | **Human oversight in practice** | **Live**: a human in the loop is not oversight unless they can catch the AI's mistakes and stop it; design checks, measures, seeded tests and a stop drill, on a fictional hospital's emergency triage tool ([below](#8-human-oversight-in-practice)) |
 
 **Educational, not legal advice.** Every artifact is a template for learning
 and adaptation. Have your data protection lead or qualified legal counsel
@@ -669,6 +669,30 @@ Checked against the UK GDPR as revised to 30 September 2026, the UK NIS
 Regulations 2018, NIS2 and the consolidated Artificial Intelligence Act of
 27 July 2026; the folder README sets out what was read, when, and what is not
 covered.
+
+## 8. Human oversight in practice
+
+A human in the loop is not oversight unless that person can catch the AI's
+mistakes and stop it. Most organisations can show that a person approves every
+AI output; few can show that the person would notice when the AI is wrong.
+
+**[human-oversight/](human-oversight/)**: one Excel workbook with eleven
+oversight design checks (the five capabilities the EU AI Act requires, the
+competence, training, authority and support a deployer must give, and two UK
+checks), five measures calculated from the logs, seeded tests, a stop drill,
+actions with owners and re-tests, and blank templates.
+
+The worked example is a fictional hospital whose emergency triage tool sets
+patient priority and a clinician approves every case. The review log shows
+about 400 cases a shift at about 4 seconds each, and about 1 override in 300.
+Twenty planted errors: the reviewers catch 3. A stop drill takes 47 minutes,
+because only the vendor can switch the tool off. Nobody was careless: the
+design made agreeing the fastest option, so the fix is to the design.
+
+Checked against the consolidated Artificial Intelligence Act of 27 July 2026,
+the EU medical device regulation as consolidated to 19 July 2026, the UK GDPR
+as revised, and the NHS clinical safety standard's legal basis; the folder
+README sets out what was read, when, and what is not covered.
 
 ## Formats
 
