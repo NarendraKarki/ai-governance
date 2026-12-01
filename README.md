@@ -45,6 +45,8 @@ the working.
 | 7 | **Incident response** | **Live**: AI incidents with no attacker and no breach, which reporting clocks start (or none), an hour-by-hour log with a live clock tracker, on a fictional energy supplier's customer-service agent ([below](#7-incident-response)) |
 | 8 | **Human oversight in practice** | **Live**: a human in the loop is not oversight unless they can catch the AI's mistakes and stop it; design checks, measures, seeded tests and a stop drill, on a fictional hospital's emergency triage tool ([below](#8-human-oversight-in-practice)) |
 
+**Related work.** [Post-quantum cryptography migration checklist for financial institutions](pqc-migration/README.md): 86 controls, a regulatory map and a sign-off test for confirming migration is complete.
+
 **Educational, not legal advice.** Every artifact is a template for learning
 and adaptation. Have your data protection lead or qualified legal counsel
 review anything before adoption.
